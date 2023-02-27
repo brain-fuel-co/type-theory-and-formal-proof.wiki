@@ -1,1 +1,15 @@
 * Computer Setup
+** Install Clojure
+** Install Emacs
+** Install Doom Emacs
+** Setup Doom Emacs for Clojure development
+** Key Commands, Modes, and General Hints
+*** C-x C-f
+This combination helps you navigate to find a file.
+*** C-x C-e
+This combination evaluates the preceding S-Expression.
+*** C-c C-x \
+(org-toggle-pretty-entries)
+This one makes LaTeX symbols show up using the UTF-8 character instead of the symbol alias.
+*** Paredit Mode: M-x paredit-mode
+This one toggles paredit mode, which is a minor mode for Emacs for navigating parenthetical expressions. [[http://danmidwood.com/content/2014/11/21/animated-paredit.html][Paredit Mode]] is a blog article that should help you get started.
